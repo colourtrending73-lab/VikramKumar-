@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html lang="hi">
 <head>
   <meta charset="utf-8" />
@@ -62,7 +63,6 @@
   </section>
 
   <section class="social-links">
-    <a href="#" target="_blank" rel="noopener">YouTube</a>
     <a href="#" target="_blank" rel="noopener">Telegram</a>
     <a href="#" target="_blank" rel="noopener">Instagram</a>
   </section>
